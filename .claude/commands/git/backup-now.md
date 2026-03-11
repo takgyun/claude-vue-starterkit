@@ -4,6 +4,7 @@ allowed-tools:
   [
     'Bash(git add:*)',
     'Bash(git commit:*)',
+    'Bash(git pull:*)',
   ]
 ---
 
@@ -21,6 +22,7 @@ allowed-tools:
 
 1. 스테이지에 올라오지 않은 파일 확인, 스테이징 함
 2. commit하며, commit message는 "[Backup] yyyyMMddHHmmssSSS" 임
+3. 기존 branch로 pull
 
 ## 커밋 포맷
 
